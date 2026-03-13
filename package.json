@@ -1,0 +1,21 @@
+{
+  "name": "sol-agent-kit",
+  "version": "0.1.0",
+  "description": "Toolkit to build autonomous AI trading agents on Solana, powered by Claude.",
+  "main": "dist/agent.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node examples/basic-strategy.ts",
+    "start": "node dist/examples/basic-strategy.js"
+  },
+  "keywords": ["solana", "trading-bot", "ai-agent", "claude", "defi", "jupiter", "autonomous"],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  }
+}
